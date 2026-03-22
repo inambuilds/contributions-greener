@@ -27,7 +27,7 @@ This is not about faking skill — it’s about improving **first impressions**.
 
 ## 🎥 Demo
 
-👉 https://youtu.be/GUpAn-poyX8?si=9fWGqMV4ivqjDyCC
+👉 https://youtu.be/
 
 ---
 
